@@ -1,1 +1,2 @@
 bilibili-api-python>=17.4
+httpx
