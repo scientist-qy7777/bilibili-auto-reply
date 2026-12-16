@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       dry_run: {description: "1=dry run (no posting)", default: "1"}
-  # schedule:  # 验证通过后再启用
-  #   - cron: "*/30 * * * *"
+  schedule:
+    - cron: "17 */2 * * *"
 permissions: {contents: write}
 jobs:
   run:
@@ -20,7 +20,7 @@ jobs:
           BILI_JCT: ${{ secrets.BILI_JCT }}
           BILI_BUVID3: ${{ secrets.BILI_BUVID3 }}
           BILI_UID: ${{ secrets.BILI_UID }}
-          DRY_RUN: ${{ inputs.dry_run || '1' }}
+          DRY_RUN: ${{ inputs.dry_run || '0' }}
       - name: Save state
         run: |
           git config user.name "github-actions"
