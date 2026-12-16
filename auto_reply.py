@@ -8,7 +8,7 @@ from bilibili_api import Credential, comment, user
 DRY = os.environ.get("DRY_RUN", "1") == "1"
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "5"))
 STATE = os.path.join(os.path.dirname(__file__), "state.json")
-SKIP = ["微信","vx","qq","加我","赚钱","兼职","刷单","贷款","赌","色","私聊","链接","http","www.",".com","广告","推广","代练","出售","价格","多少钱","政治","政府","领导"]
+SKIP = ["微信","vx","qq","加我","赚钱","兼职","刷单","贷款","赌","色","私聊","链接","http","www.",".com",".cn",".top","网站","生成站","分享一下","求分享","广告","推广","代练","出售","价格","多少钱","政治","政府","领导"]
 REPLIES = [
  "哈哈哈说得对，感谢观看！[doge]",
  "是啊，我当时看到也愣了一下[笑哭]感谢支持！",
